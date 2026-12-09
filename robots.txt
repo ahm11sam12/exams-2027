@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahm11sam12.github.io/exams-2027/sitemap.xml
